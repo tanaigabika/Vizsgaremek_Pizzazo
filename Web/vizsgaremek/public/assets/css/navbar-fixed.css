@@ -1,0 +1,97 @@
+/* Rögzített navbar */
+.navbarfull, .navbar-mobil {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.mobil-menu {
+    position: sticky;
+    top: 52px;
+    z-index: 998;
+}
+
+.profil-avatar-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #993333;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    padding: 0;
+}
+
+.profil-avatar-btn:hover {
+    background: #7a2828;
+}
+
+.profil-dropdown-menu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 50px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+    z-index: 1000;
+}
+
+.profil-dropdown-menu.aktiv {
+    display: block;
+}
+
+.profil-dropdown-menu a {
+    display: block;
+    padding: 10px 14px;
+    color: #2e2e2e;
+    text-decoration: none;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s;
+}
+
+.profil-dropdown-menu a:last-child {
+    border-bottom: none;
+}
+
+.profil-dropdown-menu a:hover {
+    background: #f5f5f5;
+    color: #993333;
+}
+
+.profil-dropdown-menu a.logout {
+    color: #d32f2f;
+}
+
+.login-btn {
+    padding: 8px 14px;
+    background: #993333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: inline-block;
+}
+
+.login-btn:hover {
+    background: #7a2828;
+    color: white;
+    text-decoration: none;
+}
+
+.profil-dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+

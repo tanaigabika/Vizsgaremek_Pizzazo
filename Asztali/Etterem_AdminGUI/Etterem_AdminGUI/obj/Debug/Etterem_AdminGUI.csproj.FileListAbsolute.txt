@@ -1,0 +1,360 @@
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\Nemtom119\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\szocs.mate\Desktop\project c#\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\szocs.mate\Desktop\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Etterem_AdminGUI.pdb
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\ZstdSharp.dll
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.pdb
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Google.Protobuf.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\MySql.Data.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Buffers.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Memory.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.AssemblyReference.cache
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe.config
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.frmfomenu.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfelhasznalok.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmfoglalasok.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmtermekek.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Frmrendelesek.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.Properties.Resources.resources
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.GenerateResource.cache
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.csproj.CoreCompileInputs.cache
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_.C63F3BAD.Up2Date
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.exe
+C:\Users\Nemtom119\Desktop\vizsgaremek\Vizsgaremek\Etterem_AdminGUI 1\Etterem_AdminGUI\obj\Debug\Etterem_AdminGUI.pdb

@@ -1,0 +1,1336 @@
+body{
+    background-color: #f1f2ee;
+}
+
+.h2etlap{
+    text-align: center;
+    padding: 40px;
+}
+
+header{
+background-image: url('../../img/line-italian-pizza-portions-variety-260nw-1988714621.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 30%;
+}
+
+body{
+    margin: 0;
+}
+
+.navbarfull {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c8c1c1;
+    padding: 10px 20px;
+  }
+
+  .navbal img,
+  .navjobb img {
+    width: 32px;
+    height: auto;
+  }
+
+  .navkozep {
+    display: flex;
+    gap: 20px;
+  }
+
+  .navkozep button {
+    background-color: #2e2e2e;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .navkozep button:hover {
+    background-color: #444;
+  }
+
+.bg-body-tertiary{
+  padding: 0%;
+}
+.container-fluid
+{
+  background-color: #BFB7B6;
+}
+
+  .pizza-row{
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 30px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .akcios-row{
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 30px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .szoveg{
+    border: 2px solid black;
+    padding: 25px;
+    background-color: #D9D9D9;
+    flex: 1;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .szoveg h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .szoveg p {
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .udito-szoveg{
+    border: 2px solid black;
+    padding: 25px;
+    background-color: #D9D9D9;
+    flex: 1;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .udito-szoveg h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .udito-szoveg p {
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .desszert-szoveg{
+    border: 2px solid black;
+    padding: 25px;
+    background-color: #D9D9D9;
+    flex: 1;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .desszert-szoveg h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .desszert-szoveg p {
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .kategoria-cim {
+    background-color: #993333;
+    color: white;
+    text-align: center;
+    padding: 35px 50px;
+    margin: 80px 0 50px 0;
+    border-radius: 15px;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: 3px solid #16213e;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .pizzasor_kep{
+    width: auto;
+    height: 280px;
+    flex-shrink: 0;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    object-fit: cover;
+  }
+
+  .container{
+    display: flex;
+  }
+
+  main {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  @media (max-width: 500px) {
+    .navbar-center{
+      display: none;
+    }
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #c9c1bd;
+    padding: 10px;
+  }
+
+
+
+      .betumeret{
+    font-size: large;
+  }
+
+
+    .popupbelso {
+    border-radius: 20px;
+    width: 50%;
+    height: 70%;
+  }
+
+  .popupbelso[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  .popic{
+    width: 50%;
+    height: auto;
+    float: left;
+    padding-right: 10px;
+    border-radius: 20px;
+  }
+
+    .kozep {
+    text-align: center;
+    font-size: large;
+  }
+
+  .kozep a {
+    color: black;
+    text-decoration: none;
+  }
+
+
+    .betumeret{
+    font-size: large;
+  }
+
+  .jobbp{
+    padding: 0px;
+    flex: 1;
+    overflow-y: auto;
+  }
+
+  .pizza-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .pizza-header h2 {
+    margin: 0;
+    flex: 1;
+  }
+
+  .jobbb{
+    float: right;
+    margin-top: 46px;
+  }
+
+  .popupkatt{
+    margin-top: 20px;
+    float: right;
+  }
+
+  .popupkatt button {
+    border-radius: 8px;
+  }
+
+  .nyil{
+    width: 20px;
+    height: auto;
+  }
+
+    .bezar{
+    width: 20px;
+    height: 20px;
+    float: right;
+  }
+
+  .bezar-gomb {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .bezar-gomb:hover {
+    opacity: 0.7;
+  }
+
+  .meret-gomb {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 0;
+    margin-top: auto;
+    padding-top: 15px;
+  }
+
+    .meretek{
+    margin-top: 5px;
+    margin-right: 0;
+    background-color: black;
+    border-color: black;
+    color: white;
+    border-radius: 7px;
+    margin-left: 0;
+  }
+
+    .meretek:focus{
+    background-color: #993333;
+  }
+
+.navbar-mobil {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c8c1c1;
+    padding: 10px 20px;
+}
+
+.mobil-nav-bal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mobil-nav-bal img {
+    width: 32px;
+    height: auto;
+}
+
+.hamburger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #2e2e2e;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.mobil-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #c8c1c1;
+    padding: 10px 20px;
+    gap: 10px;
+}
+
+.mobil-menu.active {
+    display: flex;
+}
+
+.mobil-menu button {
+    background-color: #2e2e2e;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+.mobil-menu button:hover {
+    background-color: #444;
+}
+
+  .navbar-mobil {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c8c1c1;
+    padding: 10px 20px;
+}
+
+/* hamburger menu */
+
+@media (max-width: 1000px) {
+    .navbarfull {
+        display: none !important;
+    }
+
+    .navbar-mobil {
+        display: flex;
+    }
+}
+
+
+
+  @media (max-width: 1024px) {
+    main {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .pizza-row,
+    .akcios-row {
+      margin-left: 100px;
+      margin-right: 20px;
+    }
+
+    .kategoria-cim {
+      margin: 40px 0 30px 0;
+      font-size: 28px;
+      padding: 25px 35px;
+    }
+  }
+
+  @media (max-width: 1000px) {
+    main {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .pizza-row,
+    .akcios-row {
+      margin-left: 0;
+      margin-right: 0;
+      flex-direction: column;
+    }
+
+    .kategoria-cim {
+      margin: 30px 20px 20px 20px;
+      font-size: 24px;
+      padding: 20px 30px;
+      letter-spacing: 1px;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+        justify-content: space-around;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer > div {
+        flex: 1 1 45%;
+        min-width: 150px;
+    }
+
+    .kozep {
+        display: none;
+    }
+
+    .betumeret {
+        font-size: medium;
+    }
+    .pizzasor_kep {
+      width: 100%;
+      height: auto;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      border-bottom-left-radius: 0;
+    }
+
+    .szoveg,
+    .udito-szoveg,
+    .desszert-szoveg {
+      padding: 20px;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    .navkozep {
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .navkozep button {
+      padding: 6px 10px;
+      font-size: 12px;
+    }
+
+    .h2etlap {
+      padding: 20px;
+    }
+
+    dialog.popupbelso {
+      width: 100%;
+      max-width: 100%;
+      height: 100%;
+      max-height: 100%;
+      margin: 0;
+      border-radius: 0;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .jobbp {
+      float: none;
+    }
+
+    .popic {
+      width: 100%;
+      float: none;
+      padding-right: 0;
+      margin-bottom: 10px;
+    }
+
+    .meretek {
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .navbal img,
+    .navjobb img {
+      width: 24px;
+    }
+
+    .kategoria-cim {
+      margin: 20px 10px 15px 10px;
+      font-size: 18px;
+      padding: 15px 20px;
+      letter-spacing: 0px;
+    }
+
+    .kozep {
+        display: none;
+    }
+
+    .navkozep button {
+      padding: 4px 8px;
+      font-size: 10px;
+    }
+
+    .szoveg h2,
+    .udito-szoveg h2,
+    .desszert-szoveg h2 {
+      font-size: 14px;
+    }
+
+    .szoveg p,
+    .udito-szoveg p,
+    .desszert-szoveg p {
+      font-size: 12px;
+    }
+
+    .footer {
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .betumeret,
+    .kozep {
+      font-size: 12px;
+    }
+
+    dialog {
+      width: 95%;
+      padding: 10px;
+    }
+  }
+
+
+/* ============================================================
+   KOSÁR
+   ============================================================ */
+
+.kosar-ikon-container {
+    position: relative;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+}
+
+.kosar-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #993333;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* Fedőlap */
+.kosar-fedolap {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+}
+
+.kosar-fedolap.aktiv {
+    display: block;
+}
+
+/* Panel */
+.kosar-panel {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 400px;
+    max-width: 100vw;
+    height: 100%;
+    background: #fff;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    transition: right 0.3s ease;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.18);
+}
+
+.kosar-panel.aktiv {
+    right: 0;
+}
+
+.kosar-fejlec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    background-color: #993333;
+    color: white;
+    flex-shrink: 0;
+}
+
+.kosar-fejlec h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.kosar-x-gomb {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+}
+
+.kosar-x-gomb:hover {
+    opacity: 0.75;
+}
+
+.kosar-tartalom {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 16px;
+}
+
+.kosar-ures-uzenet {
+    text-align: center;
+    color: #999;
+    margin-top: 50px;
+    font-size: 16px;
+}
+
+/* Tétel */
+.kosar-tetel {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    gap: 8px;
+}
+
+.kosar-tetel-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.kosar-tetel-nev {
+    font-weight: bold;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.kosar-tetel-meret {
+    font-size: 12px;
+    color: #777;
+}
+
+.kosar-tetel-ar {
+    font-weight: bold;
+    color: #993333;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Mennyiség */
+.kosar-mennyiseg {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.menny-gomb {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+}
+
+.menny-gomb:hover {
+    background-color: #f0f0f0;
+}
+
+.menny-szam {
+    font-weight: bold;
+    min-width: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.kosar-torol-gomb {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #cc3333;
+    font-size: 18px;
+    padding: 4px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.kosar-torol-gomb:hover {
+    color: #990000;
+}
+
+/* Lábléc */
+.kosar-lab {
+    padding: 14px 16px;
+    border-top: 2px solid #eee;
+    background: #f7f7f7;
+    flex-shrink: 0;
+}
+
+.kosar-osszeg-sor {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.kosar-rendeles-gomb {
+    width: 100%;
+    padding: 12px;
+    background-color: #993333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.kosar-rendeles-gomb:hover {
+    background-color: #7a2828;
+}
+
+.kosar-ures-gomb {
+    width: 100%;
+    padding: 9px;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.kosar-ures-gomb:hover {
+    background-color: #333;
+}
+
+/* Kosárba gomb (üdítők, desszertek) */
+.kosarba-gomb {
+    margin-top: 10px;
+    padding: 8px 18px;
+    background-color: #993333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.kosarba-gomb:hover {
+    background-color: #7a2828;
+}
+
+/* Kiválasztott méret */
+.meretek.selected {
+    background-color: #993333 !important;
+    border-color: #993333 !important;
+}
+
+/* Toast értesítő */
+.kosar-toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    text-align: center;
+    max-width: 380px;
+    width: max-content;
+}
+
+.kosar-toast.siker {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.kosar-toast.hiba {
+    background-color: #b71c1c;
+    color: white;
+    pointer-events: auto;
+}
+
+.kosar-toast.hiba a {
+    color: #ffcdd2;
+}
+
+.kosar-toast.lathato {
+    opacity: 1;
+}
+
+/* ============================================================
+   RENDELÉS MODAL
+   ============================================================ */
+
+.rendeles-fedolap {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1100;
+}
+
+.rendeles-fedolap.aktiv {
+    display: block;
+}
+
+.rendeles-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.94);
+    width: 480px;
+    max-width: calc(100vw - 32px);
+    background: #fff;
+    border-radius: 14px;
+    z-index: 1101;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    overflow: hidden;
+}
+
+.rendeles-modal.aktiv {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.rendeles-modal-fejlec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 22px;
+    background-color: #993333;
+    color: white;
+}
+
+.rendeles-modal-fejlec h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.rendeles-x-gomb {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.rendeles-x-gomb:hover {
+    opacity: 0.75;
+}
+
+.rendeles-modal-tartalom {
+    padding: 22px 24px;
+}
+
+.rendeles-osszeg-elonezet {
+    margin-bottom: 18px;
+}
+
+.rendeles-osszeg-sor {
+    display: flex;
+    justify-content: space-between;
+    background: #f7f0f0;
+    border: 1px solid #e8c8c8;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 16px;
+    color: #993333;
+}
+
+.rendeles-mezo-csoport {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.rendeles-label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.rendeles-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.rendeles-input:focus {
+    border-color: #993333;
+}
+
+.rendeles-hiba {
+    color: #cc0000;
+    font-size: 13px;
+    min-height: 16px;
+}
+
+.fizetes-radio-csoport {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.fizetes-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px 18px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 130px;
+    transition: border-color 0.2s, background 0.2s;
+    user-select: none;
+}
+
+.fizetes-radio-label:has(input:checked) {
+    border-color: #993333;
+    background: #f7f0f0;
+}
+
+.fizetes-radio-label input[type="radio"] {
+    accent-color: #993333;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.fizetes-radio-szoveg {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.rendeles-modal-gomb-sor {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.rendeles-visszagomb {
+    flex: 1;
+    padding: 11px;
+    background: #eee;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rendeles-visszagomb:hover {
+    background: #ddd;
+}
+
+.rendeles-leadgomb {
+    flex: 2;
+    padding: 11px;
+    background-color: #993333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rendeles-leadgomb:hover:not(:disabled) {
+    background-color: #7a2828;
+}
+
+.rendeles-leadgomb:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Sikeres rendelés modal */
+.rendeles-siker-modal .siker-tartalom {
+    padding: 36px 28px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.siker-ikon {
+    font-size: 56px;
+    line-height: 1;
+}
+
+.rendeles-siker-modal h2 {
+    margin: 0;
+    color: #2e7d32;
+    font-size: 24px;
+}
+
+.rendeles-siker-modal p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.rendeles-siker-modal .rendeles-leadgomb {
+    flex: none;
+    width: 100%;
+    max-width: 200px;
+    margin-top: 8px;
+}
+
+/* ============================================================
+   PIZZA EXTRAS
+   ============================================================ */
+
+/* Kosárba gomb a méret kiválasztás után */
+.kosarba-szekcion {
+    padding: 12px 40px 4px 40px;
+}
+
+.kosarba-pizza-gomb {
+    width: 100%;
+    padding: 10px;
+    background-color: #993333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+}
+
+.kosarba-pizza-gomb:hover {
+    background-color: #7a2828;
+}
+
+/* Extrák modal (dialog elem) */
+.extras-modal {
+    width: 420px;
+    max-width: calc(100vw - 24px);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.35);
+    padding: 0;
+}
+
+.extras-modal::backdrop {
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.extras-fejlec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: #993333;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.extras-fejlec h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.extras-x-gomb {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.extras-x-gomb:hover {
+    opacity: 0.75;
+}
+
+.extras-tartalom {
+    padding: 18px 20px;
+}
+
+.extras-pizza-nev {
+    font-weight: bold;
+    font-size: 15px;
+    color: #993333;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Csoportok */
+.extras-csoport {
+    margin-bottom: 16px;
+}
+
+.extras-csoport-cim {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #777;
+    margin-bottom: 8px;
+    padding: 4px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Extra tétel sor */
+.extra-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    margin-bottom: 4px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+    user-select: none;
+}
+
+.extra-item:hover {
+    border-color: #993333;
+    background: #fdf5f5;
+}
+
+.extra-item input[type="checkbox"] {
+    accent-color: #993333;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.extra-item input[type="checkbox"]:checked + span {
+    font-weight: bold;
+}
+
+.extra-item span {
+    flex: 1;
+    font-size: 14px;
+}
+
+.extra-ar {
+    font-size: 13px;
+    color: #993333;
+    font-weight: bold;
+    white-space: nowrap;
+    flex: none !important;
+}
+
+/* Végösszeg sor */
+.extras-osszeg-sor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    margin: 14px 0 12px;
+    background: #f7f0f0;
+    border: 1px solid #e8c8c8;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #993333;
+}
+
+/* Gombsor */
+.extras-gomb-sor {
+    display: flex;
+    gap: 10px;
+}
+
+.extras-nem-ker-gomb {
+    flex: 1;
+    padding: 11px;
+    background: #eee;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.extras-nem-ker-gomb:hover {
+    background: #ddd;
+}
+
+.extras-kosarba-gomb {
+    flex: 2;
+    padding: 11px;
+    background-color: #993333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.extras-kosarba-gomb:hover {
+    background-color: #7a2828;
+}
+
+.jobbp p {
+    text-align: left;
+}
+
+/* Kívánság pizza extras */
+.kivansag-extras-info {
+    text-align: center;
+    font-size: 14px;
+    color: #993333;
+    padding: 8px 10px;
+    background: #f7f0f0;
+    border: 1px solid #e8c8c8;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.kivansag-extras-hiba {
+    text-align: center;
+    color: #cc0000;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 18px;
+    margin-bottom: 4px;
+}
+
+.extras-kosarba-gomb:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
